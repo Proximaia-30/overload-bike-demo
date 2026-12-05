@@ -23,5 +23,6 @@
 .pc .tx{position:absolute;left:16px;right:16px;bottom:16px;z-index:2;display:grid;gap:10px}.pc h3{font-size:36px;text-transform:uppercase;line-height:.9}
 .cs{padding:90px 16px}.cs .ms{columns:2;column-gap:10px;margin-top:24px}.cs .ms img{width:100%;border-radius:14px;margin-bottom:10px;break-inside:avoid}
 .ct{padding:80px 18px;text-align:center;background:radial-gradient(80% 70% at 50% 100%,rgba(255,150,0,.35),transparent),#0b0a14}.ct p{margin:14px 0 22px;font-size:20px}
+.feat img{width:100%;display:block}.feat p{padding:10px 16px;font-size:13px;opacity:.6;background:#0b0a14}
 .ft{background:#06050c}.ft .soc a{background:#ffb300}
 @media(min-width:860px){.cs .ms{columns:4}.cols{gap:18px}}
