@@ -26,3 +26,4 @@
 .feat img{width:100%;display:block}.feat p{padding:10px 16px;font-size:13px;opacity:.6;background:#0b0a14}
 .ft{background:#06050c}.ft .soc a{background:#ffb300}
 @media(min-width:860px){.cs .ms{columns:4}.cols{gap:18px}}
+.hero>.cols{position:absolute}.hd img{height:76px;width:76px;border-radius:14px}.hero{padding-top:120px}
