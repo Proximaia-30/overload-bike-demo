@@ -27,3 +27,4 @@
 .ft{background:#06050c}.ft .soc a{background:#ffb300}
 @media(min-width:860px){.cs .ms{columns:4}.cols{gap:18px}}
 .hero>.cols{position:absolute}.hd img{height:76px;width:76px;border-radius:14px}.hero{padding-top:120px}
+.hd{position:absolute}.hd img{height:170px;width:170px;border-radius:18px}.hero{padding-top:200px}
